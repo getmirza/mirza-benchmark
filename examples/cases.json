@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "case_id": "study-fa-public-001",
+      "family": "study",
+      "source": {"tier": "public", "modality": "youtube", "language": "fa", "duration_seconds": 900},
+      "source_ref": "https://www.youtube.com/watch?v=QMSzEDgXCws",
+      "brief": "یک جزوهٔ آموزشی فارسی بساز: عنوان، هدف، سه موضوع اصلی، پیش‌نیاز، مراحل راه‌اندازی و نکات عملی.",
+      "required_sections": ["title", "goal", "main_topics", "prerequisites", "setup_steps", "practical_tips"],
+      "gold_facts": [
+        {"id": "three_main_topics", "weight": 3, "requires_anchor": true},
+        {"id": "setup_requirement", "weight": 2, "requires_anchor": true},
+        {"id": "practical_configuration", "weight": 1, "requires_anchor": false}
+      ]
+    }
+  ]
+}

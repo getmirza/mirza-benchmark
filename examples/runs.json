@@ -1,0 +1,40 @@
+{
+  "runs": [
+    {
+      "case_id": "study-fa-public-001",
+      "system": "NotebookLM",
+      "system_version": "web",
+      "status": "completed",
+      "input_steps": 2,
+      "time_to_first_result_seconds": 10,
+      "delivery": {"format": "notebook", "export_ready": false},
+      "sections_present": ["title", "goal", "main_topics", "prerequisites", "setup_steps", "practical_tips"],
+      "facts": [
+        {"id": "three_main_topics", "status": "correct", "anchor_verified": true},
+        {"id": "setup_requirement", "status": "correct", "anchor_verified": true},
+        {"id": "practical_configuration", "status": "correct", "anchor_verified": false}
+      ]
+    },
+    {
+      "case_id": "study-fa-public-001",
+      "system": "Mirza",
+      "system_version": "telegram-production",
+      "status": "completed",
+      "input_steps": 1,
+      "time_to_final_result_seconds": 79,
+      "delivery": {"format": "markdown", "export_ready": true},
+      "sections_present": [],
+      "facts": [
+        {"id": "three_main_topics", "status": "correct", "anchor_verified": false},
+        {"id": "setup_requirement", "status": "missing", "anchor_verified": false}
+      ]
+    },
+    {
+      "case_id": "study-fa-public-001",
+      "system": "Example blocked system",
+      "system_version": "web",
+      "status": "blocked",
+      "blocked_reason": "requires payment method before trial execution"
+    }
+  ]
+}
